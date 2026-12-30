@@ -1,4 +1,4 @@
-use carphys::{Input, PartConditions, Vehicle, VehicleParams, NEW_CONDITION};
+use galawww::{Input, PartConditions, Vehicle, VehicleParams, NEW_CONDITION};
 
 const DT: f64 = 1.0 / 60.0;
 
