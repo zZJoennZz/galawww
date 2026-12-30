@@ -1,12 +1,12 @@
 [package]
-name = "carphys"
+name = "galawww"
 version = "0.1.0"
 edition = "2021"
-description = "A small vehicle physics engine for car driving simulators"
+description = "A vehicle physics engine for driving simulators"
 license = "MIT"
 
 [lib]
-name = "carphys"
+name = "galawww"
 path = "src/lib.rs"
 
 [[bin]]

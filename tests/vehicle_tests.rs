@@ -1,8 +1,8 @@
-use carphys::{GearMode, Input, Vehicle, VehicleParams};
+use galawww::{GearMode, Input, Vehicle, VehicleParams};
 
 const DT: f64 = 1.0 / 60.0;
 
-fn run(car: &mut Vehicle, input: &Input, seconds: f64) -> carphys::Telemetry {
+fn run(car: &mut Vehicle, input: &Input, seconds: f64) -> galawww::Telemetry {
     let n = (seconds / DT).round() as usize;
     let mut t = car.telemetry();
     for _ in 0..n {

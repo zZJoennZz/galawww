@@ -1,4 +1,4 @@
-use carphys::{Input, Telemetry, TireParams, Vehicle, VehicleParams};
+use galawww::{Input, Telemetry, TireParams, Vehicle, VehicleParams};
 
 const DT: f64 = 1.0 / 60.0;
 

@@ -1,4 +1,4 @@
-use carphys::{
+use galawww::{
     Input, TireCompound, TireParams, TireSize, TireSpec, Vehicle, VehicleParams, REFERENCE_LOAD_N,
 };
 

@@ -1,6 +1,6 @@
 //! Demo runs: straight acceleration, braking, skidpad cornering and a slalom.
 
-use carphys::{
+use galawww::{
     BodyMaterial, CrankMaterial, EngineSpec, GearMode, HeadType, Input, Telemetry, Vehicle,
     VehicleParams,
 };
