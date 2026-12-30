@@ -1,0 +1,19 @@
+# Rust build output
+target/
+**/*.rs.bk
+*.pdb
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.iml
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Freebuff local state
+.freebuff/

@@ -1,0 +1,19 @@
+[package]
+name = "carphys"
+version = "0.1.0"
+edition = "2021"
+description = "A small vehicle physics engine for car driving simulators"
+license = "MIT"
+
+[lib]
+name = "carphys"
+path = "src/lib.rs"
+
+[[bin]]
+name = "sim"
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
