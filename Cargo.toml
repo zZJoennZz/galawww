@@ -2,8 +2,12 @@
 name = "galawww"
 version = "0.1.0"
 edition = "2021"
-description = "A vehicle physics engine for driving simulators"
+description = "Vehicle physics simulation for driving simulators: tires, suspension, drivetrain, brakes, driver aids and component wear."
 license = "MIT"
+readme = "README.md"
+repository = "https://github.com/zZJoennZz/galawww"
+keywords = ["vehicle", "physics", "driving", "simulator", "tires"]
+categories = ["simulation", "games"]
 
 [lib]
 name = "galawww"
